@@ -1,0 +1,11 @@
+{
+    "mcpServers": {
+        "laravel-boost": {
+            "command": "/usr/bin/php8.4",
+            "args": [
+                "/home/cocouvialexandro/laravel_formation/laravel_form/artisan",
+                "boost:mcp"
+            ]
+        }
+    }
+}
